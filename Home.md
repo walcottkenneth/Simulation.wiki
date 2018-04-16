@@ -1,0 +1,7 @@
+Lost in Los Angeles is a text based puzzle game. 
+
+The goal of the player is to wander around a 11 by 11 grid to find 4 crystals guarded by four riddles. When asked a riddle, the player must answer correctly, or lose a life point. After they lose 10 life points, they die and the game ends. However, should the player find all four crystals and solves the riddles, they win the game. While traversing the map, the player can ask fortune teller for help. When asked, she'll give a cryptic clue as to where the closest crystal is.
+
+The game runs on a while loop where the player enters movement commands. When the player's position hits one of four predetermined marks, a second while loop is triggered. These smaller while loops are "quiz" loops which asks the player the riddles. After entering the correct answer, the code breaks from the loop and continues in the main loop.
+
+The Player and riddles all have their own classes containing information. The player class holds life, x position, y position, and get and set functions; while the riddles hold x and y positions, solved booleans, and a "quiz" function, that holds the riddle while loop. All of the puzzles use inheritance from an unused parent puzzle class.
