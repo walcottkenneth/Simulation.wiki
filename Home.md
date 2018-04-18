@@ -1,4 +1,4 @@
-Lost in Los Angeles is a text based puzzle game. 
+"Lost in Los Angeles" is a text based puzzle game. 
 
 The goal of the player is to wander around a 11 by 11 grid to find 4 crystals guarded by four riddles. When asked a riddle, the player must answer correctly, or lose a life point. After they lose 10 life points, they die and the game ends. However, should the player find all four crystals and solves the riddles, they win the game. While traversing the map, the player can ask fortune teller for help. When asked, she'll give a cryptic clue as to where the closest crystal is.
 
